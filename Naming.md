@@ -1,0 +1,1 @@
+In this chapter we have a closer look at name mappings and spaces.
